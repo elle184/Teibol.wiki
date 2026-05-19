@@ -3,7 +3,8 @@
 | Nombre | Borrar todas las filas |
 | Descripción | Como usuario quiero borrar filas de forma masiva con una opción de checkbox. Para ello cuando haya creado cierta cantidad de filas quiero que Teibol tenga la opción de seleccionar todas las filas que quiero borrar. |
 Criterios de aceptación | <ol><li>Teibol debe tener una opción que me permita seleccionar todas las filas.</li><li>Teibol debe tener una opción para borrar todas las filas seleccionadas.</li><li>Una vez que haya seleccionado las filas a borrar y cuando haga clic en la opción mencionada en el criterio de aceptación No. 2, las filas deben ser eliminadas de la tabla HTML.</li></ol> |
-| Mock |<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/1dba3db8-5e7e-4cd7-b58c-b0bb1eb62e9d" /> |
+| Prototipo | 
+<img width="100%" height="100%" alt="HU001" src="https://github.com/user-attachments/assets/2bff5758-1911-4ff8-9580-9a266503c8fb" /> |
 | Puntos de historia | 1 |
 | Valor de negocio | 5 |
 | Responsable | Adrián Francisco Becerra Arias |
