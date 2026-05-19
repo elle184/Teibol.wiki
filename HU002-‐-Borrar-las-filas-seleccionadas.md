@@ -3,7 +3,7 @@
 | Nombre | Borrar las filas seleccionadas |
 | Descripción | Como usuario quiero borrar filas de forma masiva con una opción de selección que haga parte de la fila. Para ello cuando haya creado cierta cantidad de filas quiero que Teibol tenga la opción de selección de las filas que quiero borrar haciendo clic en la opción de checkbox adjunta. |
 Criterios de aceptación | <ol><li>La selección de las filas debe ser de forma aleatoria. Esto significa que puedo seleccionar la fila(s) que necesite borrar.</li><li>Teibol debe tener una opción para borrar todas las filas seleccionadas.</li><li>Una vez que haya seleccionado las filas a borrar y cuando haga clic en la opción mencionada en el criterio de aceptación No. 3, las filas deben ser eliminadas de la tabla HTML.</li></ol> |
-| Mock | <img width="901" height="921" alt="HU002" src="https://github.com/user-attachments/assets/17f63595-dd1c-48cb-ba87-54a44c13af8b" /> |
+| Mock | <img width="100%" height="100%" alt="HU002" src="https://github.com/user-attachments/assets/17f63595-dd1c-48cb-ba87-54a44c13af8b" /> |
 | Puntos de historia | 1 |
 | Valor de negocio | 5 |
 | Responsable | Adrián Francisco Becerra Arias |
